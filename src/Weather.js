@@ -21,18 +21,28 @@ export default function Weather(props) {
   }
 
   return (
-    <div className="weather-info">
-      <ul>
-        <li>Temperature: {Math.round(weather.temperature.current)}°C</li>
-        <li>
-          Description:{" "}
-          {weather.condition.description.charAt(0).toUpperCase() +
-            weather.condition.description.slice(1)}
-        </li>
-        <li>Humidity: {weather.temperature.humidity}%</li>
-        <li>Wind: {Math.round(weather.wind.speed)} km/h</li>
-        <WeatherIcon code={weather.condition.icon} />
-      </ul>
-    </div>
+    <>
+      <div className="weather-info">
+        <ul>
+          <li>Temperature: {Math.round(weather.temperature.current)}°C</li>
+          <li>
+            Description:{" "}
+            {weather.condition.description.charAt(0).toUpperCase() +
+              weather.condition.description.slice(1)}
+          </li>
+          <li>Humidity: {weather.temperature.humidity}%</li>
+          <li>Wind: {Math.round(weather.wind.speed)} km/h</li>
+          <WeatherIcon code={weather.condition.icon} />
+        </ul>
+      </div>
+      <small>
+        <a href="https://github.com/cristhianc/weather-app" target="_blank" rel="noopener noreferrer">
+          Open-source code
+        </a>
+        by
+        <a href="https://www.linkedin.com/in/cris-cara%C3%A7a-b975163a8/" target="_blank" rel="noopener noreferrer">Cristhiane Caraça
+        </a>
+      </small>
+    </>
   );
 }
