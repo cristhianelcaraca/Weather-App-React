@@ -36,3 +36,19 @@ input[type="submit"] {
   padding: 8px 16px;
   cursor: pointer;
 }
+
+.footer {
+  display: block;
+  margin-top: 30px;
+  font-size: 14px;
+  color: #666;
+}
+
+.footer a {
+  color: #3b82f6;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}

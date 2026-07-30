@@ -35,7 +35,6 @@ export default function Weather(props) {
           <WeatherIcon code={weather.condition.icon} />
         </ul>
       </div>
-      <div style={{ color: "red", marginTop: "20px" }}>TESTE</div>
     </>
   );
 }
